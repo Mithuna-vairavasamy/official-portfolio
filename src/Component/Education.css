@@ -1,0 +1,230 @@
+.education-section {
+  padding: 60px 20px;
+  text-align: center;
+  background: #0b0b0b; /* Elegant dark background */
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+.back-button {
+  position: absolute;  /* Take it out of normal flow */
+  top: 20px;           /* Distance from top */
+  right: 20px;         /* Distance from right */
+  padding: 8px 14px;
+  background: #4cafef;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+  z-index: 100; /* stays above content */
+}
+
+.back-button:hover {
+  background: #3790d8;
+}
+
+
+.back-button:hover {
+  color: #f39c12;
+}
+
+.name-heading {
+  font-size: 2.4rem;
+  margin-bottom: 12px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.white-text {
+  color: #00ffe7;
+}
+
+.highlight-text {
+  color: #f39c12;
+}
+
+.education-title {
+  font-size: 2rem;
+  margin: 25px 0;
+  border-bottom: 2px solid #00ffe7;
+  display: inline-block;
+  padding-bottom: 8px;
+  color: #fff;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.edu-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.edu-card {
+  background: rgba(18, 18, 18, 0.95);
+  border-radius: 14px;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  box-shadow: 0 0 18px rgba(0, 255, 231, 0.7),
+              0 0 28px rgba(0, 255, 231, 0.5);
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.edu-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 25px rgba(0, 255, 231, 0.9),
+              0 0 40px rgba(0, 255, 231, 0.7);
+}
+
+.edu-left {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  color: #fff;
+}
+
+.edu-icon, .edu-img {
+  font-size: 2.2rem;
+  color: #00ffe7;
+  filter: drop-shadow(0 0 6px #00ffe7);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.edu-card:hover .edu-icon,
+.edu-card:hover .edu-img {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 10px #f39c12);
+}
+
+.edu-right {
+  text-align: right;
+  max-width: 60%;
+  color: #eaeaea;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.institution {
+  font-size: 1rem;
+  color: #bbb;
+}
+
+.year {
+  font-size: 0.95rem;
+  color: #999;
+}
+
+.percentage {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #f39c12;
+}
+
+.edu-img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  background-color: white;
+}
+
+
+.cert-btn {
+  margin-top: 10px;
+  padding: 6px 12px;
+  background: #4cafef;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.cert-btn:hover {
+  background: #3790d8;
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  position: relative;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 90%;
+  max-height: 90%;
+  overflow: hidden;
+}
+
+.modal-img {
+  max-width: 100%;
+  max-height: 80vh;
+  border-radius: 8px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+
+
+/* Make cards stack on small screens */
+@media (max-width: 768px) {
+  .edu-card {
+    flex-direction: column; /* Stack left and right vertically */
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .edu-left {
+    margin-bottom: 15px; /* Space between icon/title and description */
+  }
+
+  .edu-right {
+    max-width: 100%; /* Take full width on mobile */
+  }
+}
+@media (max-width: 480px) {
+  .edu-card {
+    padding: 15px;
+  }
+
+  .edu-title {
+    font-size: 1.5rem;
+  }
+
+  .edu-right p {
+    font-size: 0.9rem;
+  }
+
+  .edu-left h3 {
+    font-size: 1rem;
+  }
+}

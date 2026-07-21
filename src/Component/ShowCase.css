@@ -1,0 +1,330 @@
+.showcase-container {
+  background: linear-gradient(135deg, #050816 0%, #0d1b2a 100%);
+  min-height: 100vh;
+  padding: 60px 8%;
+  color: #ffffff;
+}
+
+.showcase-title {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.showcase-subtitle {
+  text-align: center;
+  color: #cfd8dc;
+  font-size: 1.1rem;
+  margin-bottom: 60px;
+}
+
+.showcase-card {
+  margin-bottom: 70px;
+  border-radius: 24px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+  transition: all 0.35s ease;
+}
+
+.showcase-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 70px rgba(0, 229, 255, 0.2);
+}
+
+.showcase-image {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+.showcase-content {
+  padding: 35px;
+}
+
+.showcase-content h2 {
+  margin: 0;
+  color: #00e5ff;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.showcase-content h4 {
+  margin-top: 10px;
+  color: #90caf9;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.showcase-content p {
+  margin-top: 20px;
+  color: #d6d6d6;
+  line-height: 1.8;
+  font-size: 1rem;
+  text-align: justify;
+}
+
+.showcase-content h3 {
+  margin-top: 30px;
+  margin-bottom: 18px;
+  color: #ffffff;
+}
+
+.tech-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tech-badge {
+  background: linear-gradient(135deg, #00bcd4, #1976d2);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: 0.3s;
+  cursor: default;
+}
+
+.tech-badge:hover {
+  transform: scale(1.08);
+  background: linear-gradient(135deg, #00e5ff, #2979ff);
+}
+
+.slick-slider {
+  width: 100%;
+}
+
+.slick-slide img {
+  display: block;
+}
+
+.slick-prev,
+.slick-next {
+  width: 45px;
+  height: 45px;
+  z-index: 10;
+}
+
+.slick-prev {
+  left: 18px;
+}
+
+.slick-next {
+  right: 18px;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  color: white;
+  font-size: 32px;
+}
+
+.slick-dots {
+  bottom: 15px;
+}
+
+.slick-dots li button:before {
+  color: white;
+  font-size: 12px;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #00e5ff;
+}
+
+/* -------------------- Desktop Large -------------------- */
+
+@media (min-width: 1440px) {
+  .showcase-container {
+    max-width: 1500px;
+    margin: auto;
+  }
+
+  .showcase-image {
+    height: 600px;
+  }
+
+  .showcase-title {
+    font-size: 3.5rem;
+  }
+}
+
+/* -------------------- Laptop -------------------- */
+
+@media (max-width: 1200px) {
+  .showcase-container {
+    padding: 50px 6%;
+  }
+
+  .showcase-image {
+    height: 420px;
+  }
+
+  .showcase-title {
+    font-size: 2.7rem;
+  }
+}
+
+/* -------------------- Tablet -------------------- */
+
+@media (max-width: 992px) {
+  .showcase-container {
+    padding: 40px 5%;
+  }
+
+  .showcase-title {
+    font-size: 2.3rem;
+  }
+
+  .showcase-subtitle {
+    font-size: 1rem;
+  }
+
+  .showcase-image {
+    height: 340px;
+  }
+
+  .showcase-content {
+    padding: 28px;
+  }
+
+  .showcase-content h2 {
+    font-size: 1.8rem;
+  }
+
+  .showcase-content h4 {
+    font-size: 1.05rem;
+  }
+
+  .showcase-content p {
+    font-size: 0.95rem;
+  }
+
+  .tech-badge {
+    font-size: 0.82rem;
+  }
+}
+
+/* -------------------- Mobile -------------------- */
+
+@media (max-width: 768px) {
+  .showcase-container {
+    padding: 25px 15px;
+  }
+
+  .showcase-title {
+    font-size: 2rem;
+  }
+
+  .showcase-subtitle {
+    font-size: 0.9rem;
+    margin-bottom: 35px;
+  }
+
+  .showcase-card {
+    border-radius: 18px;
+    margin-bottom: 40px;
+  }
+
+  .showcase-image {
+    height: 240px;
+  }
+
+  .showcase-content {
+    padding: 20px;
+  }
+
+  .showcase-content h2 {
+    font-size: 1.45rem;
+  }
+
+  .showcase-content h4 {
+    font-size: 1rem;
+  }
+
+  .showcase-content p {
+    font-size: 0.9rem;
+    line-height: 1.7;
+  }
+
+  .tech-container {
+    gap: 8px;
+  }
+
+  .tech-badge {
+    font-size: 0.75rem;
+    padding: 8px 12px;
+  }
+
+  .slick-prev,
+  .slick-next {
+    width: 35px;
+    height: 35px;
+  }
+
+  .slick-prev {
+    left: 6px;
+  }
+
+  .slick-next {
+    right: 6px;
+  }
+
+  .slick-prev:before,
+  .slick-next:before {
+    font-size: 22px;
+  }
+}
+
+/* -------------------- Small Phones -------------------- */
+
+@media (max-width: 480px) {
+  .showcase-container {
+    padding: 18px 10px;
+  }
+
+  .showcase-title {
+    font-size: 1.6rem;
+  }
+
+  .showcase-subtitle {
+    font-size: 0.8rem;
+  }
+
+  .showcase-image {
+    height: 190px;
+  }
+
+  .showcase-content {
+    padding: 16px;
+  }
+
+  .showcase-content h2 {
+    font-size: 1.2rem;
+  }
+
+  .showcase-content h4 {
+    font-size: 0.9rem;
+  }
+
+  .showcase-content p {
+    font-size: 0.82rem;
+  }
+
+  .tech-badge {
+    font-size: 0.68rem;
+    padding: 6px 10px;
+  }
+
+  .slick-prev,
+  .slick-next {
+    display: none !important;
+  }
+}
