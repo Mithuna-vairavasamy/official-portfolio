@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { FaLinkedin, FaGithub, FaEnvelope } from 'react-icons/fa';
 import { Typewriter } from 'react-simple-typewriter';
-import profile from '../Assest/profile.jpg'
+import profile from '../Assest/DEGREE_IMAGE_2.png';
 import { Link } from 'react-router-dom';
 
 const ProfileCard = () => {
